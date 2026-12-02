@@ -1,7 +1,7 @@
 <!-- 顶部动态打字机欢迎横幅 -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3500&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Lujia+Yan!+%F0%9F%91%8B;Software+Engineering+Student+%F0%9F%92%BB;Building+Web+Apps+%26+Creative+UI+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3500&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Yan+Lujia!+%F0%9F%91%8B;Software+Engineering+Student+%F0%9F%92%BB;Building+Web+Apps+%26+Creative+UI+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </div>
 
@@ -46,7 +46,7 @@ I'm a **Software Engineering** undergraduate from China, currently studying and 
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=LYJane7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8" alt="LYJane7's GitHub stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=LYJane7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8" alt="Yan Lujia's GitHub stats" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LYJane7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8" alt="Top Languages" />
 </div>
 
